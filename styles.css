@@ -1,0 +1,375 @@
+/* ============================================
+   Custom Reveal.js Theme - Srimal Pitch
+   Moon Theme Customization
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap');
+
+:root {
+    --primary-color: #3b82f6;
+    --accent-color: #f97316;
+    --text-color: #ffffff;
+    --bg-dark: #1e1e2e;
+}
+
+/* ============================================
+   Global Styles
+   ============================================ */
+
+.reveal {
+    font-family: 'Lato', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: var(--text-color);
+}
+
+.reveal h1,
+.reveal h2,
+.reveal h3,
+.reveal h4,
+.reveal h5,
+.reveal h6 {
+    font-family: 'Lato', sans-serif;
+    text-transform: none;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    word-wrap: break-word;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.reveal h1 {
+    font-size: 4em;
+    margin-bottom: 0.3em;
+}
+
+.reveal h2 {
+    font-size: 2.8em;
+    margin-bottom: 0.5em;
+}
+
+.reveal h3 {
+    font-size: 2em;
+    margin-bottom: 0.3em;
+}
+
+.reveal h4 {
+    font-size: 1.5em;
+}
+
+.reveal p {
+    line-height: 1.6;
+    font-size: 0.9em;
+}
+
+.reveal a {
+    color: var(--accent-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.reveal a:hover {
+    color: #fbbf24;
+}
+
+.reveal ul,
+.reveal ol {
+    margin: 20px 0;
+}
+
+.reveal li {
+    margin-bottom: 15px;
+}
+
+/* ============================================
+   Background Images with Overlay
+   ============================================ */
+
+.content-overlay {
+    padding: 60px;
+    max-width: 900px;
+    margin: auto;
+    animation: fadeInUp 0.8s ease-out;
+}
+
+.content-overlay h2 {
+    color: #60a5fa;
+    margin-bottom: 25px;
+}
+
+.content-overlay h3 {
+    color: #93c5fd;
+    margin-bottom: 15px;
+}
+
+.content-overlay p {
+    font-size: 1.1em;
+    line-height: 1.8;
+    opacity: 0.95;
+}
+
+.role {
+    font-size: 1em;
+    color: #fbbf24;
+    margin-bottom: 15px;
+    font-style: italic;
+    font-weight: 600;
+}
+
+.highlight-ai {
+    color: #fbbf24;
+    font-weight: 700;
+}
+
+/* ============================================
+   Title Slide & Hero Slides
+   ============================================ */
+
+.hero-slide {
+    display: flex !important;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 60px !important;
+}
+
+.title-main {
+    font-size: 4.5rem;
+    margin-bottom: 30px;
+    animation: slideInDown 0.8s ease-out;
+}
+
+.title-sub {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    opacity: 0.9;
+    animation: slideInUp 0.8s ease-out 0.2s both;
+}
+
+.title-tagline {
+    font-size: 1.3rem;
+    opacity: 0.85;
+    animation: fadeIn 1s ease-out 0.4s both;
+}
+
+.closing-slide {
+    background: rgba(15, 23, 42, 0.9) !important;
+}
+
+/* ============================================
+   CTA Buttons
+   ============================================ */
+
+.cta-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.btn {
+    padding: 15px 40px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 700;
+    font-family: 'Lato', sans-serif;
+}
+
+.btn-primary {
+    background: var(--accent-color);
+    color: white;
+    box-shadow: 0 4px 15px rgba(249, 115, 22, 0.3);
+}
+
+.btn-primary:hover {
+    background: #ea580c;
+    transform: scale(1.08);
+    box-shadow: 0 8px 25px rgba(249, 115, 22, 0.5);
+}
+
+.btn-secondary {
+    background: rgba(255, 255, 255, 0.15);
+    color: white;
+    border: 2px solid rgba(255, 255, 255, 0.4);
+}
+
+.btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.25);
+    border-color: rgba(255, 255, 255, 0.6);
+    transform: scale(1.08);
+}
+
+/* ============================================
+   Animations
+   ============================================ */
+
+@keyframes slideInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes zoomIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* ============================================
+   Reveal.js Customization
+   ============================================ */
+
+.reveal .slides {
+    text-align: center;
+}
+
+.reveal .slides section {
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.reveal .slides section section {
+    background-color: transparent;
+}
+
+/* Progress bar styling */
+.reveal .progress {
+    background: rgba(249, 115, 22, 0.3);
+}
+
+.reveal .progress span {
+    background: var(--accent-color);
+    transition: width 0.3s ease;
+}
+
+/* Controls */
+.reveal .controls button {
+    color: var(--accent-color);
+    font-size: 1.2em;
+}
+
+.reveal .controls button:hover {
+    color: #fbbf24;
+}
+
+/* Slide numbering */
+.reveal .slide-number {
+    font-size: 1em;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+/* Speaker notes background */
+.reveal .speaker-notes {
+    background: rgba(30, 30, 46, 0.95);
+    color: #e5e7eb;
+}
+
+/* ============================================
+   Responsive Design
+   ============================================ */
+
+@media (max-width: 768px) {
+    .reveal h1 {
+        font-size: 2.5em;
+    }
+
+    .reveal h2 {
+        font-size: 2em;
+    }
+
+    .reveal h3 {
+        font-size: 1.5em;
+    }
+
+    .reveal p {
+        font-size: 1em;
+    }
+
+    .content-overlay {
+        padding: 30px;
+        max-width: 100%;
+    }
+
+    .cta-buttons {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .btn {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .reveal ul,
+    .reveal ol {
+        font-size: 0.9em;
+    }
+}
